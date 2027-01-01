@@ -14,4 +14,4 @@
 
 mcp==2.3.0
 caldav==3.7.0
-uvicorn==0.54.0
+uvicorn==0.58.0
